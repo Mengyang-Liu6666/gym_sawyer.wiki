@@ -12,6 +12,8 @@
         ```bash
         git clone https://github.com/Mengyang-Liu6666/sawyer_simulator.git
         ```
+    *   Then select (s)kip after running `wstool update`.
+
         This branch includes the changes addressed in [issue #52](https://github.com/RethinkRobotics/sawyer_simulator/pull/52).
 
 ### 3: Python version ambiguity issue
